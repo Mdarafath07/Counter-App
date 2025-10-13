@@ -68,7 +68,28 @@ class _CounterappState extends State<Counterapp> {
                   color: Colors.white,
                 ),)),
               ],
-            )
+            ),
+            SizedBox(height: 20,),
+            ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                    elevation: 5,
+                    backgroundColor: Colors.grey,
+                    shape:RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(100),
+                    )
+                ), onPressed: (){
+              setState(() {
+                counter=0;
+                print(counter);
+              });
+
+
+            }, child: Text("Reset",style: TextStyle(
+              fontSize: 50,
+              fontWeight: FontWeight.w900,
+              color: Colors.white,
+            ),)),
+
           ],
         ),
       ),
